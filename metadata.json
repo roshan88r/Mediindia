@@ -1,0 +1,6 @@
+{
+  "name": "MediMap India",
+  "description": "Search and navigate to nearby hospitals, emergency care, and specialty clinics across India using Google Maps Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
